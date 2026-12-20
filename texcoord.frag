@@ -5,6 +5,7 @@ precision mediump float;
 varying vec2 vTexCoord;
 
 uniform vec2 resolution;
+uniform vec2 redCircle;
 
 void main() {
 
@@ -15,10 +16,15 @@ void main() {
   // correct the aspect ration on the x direction
   coord.x *= resolution.x;
   coord.y *= resolution.y;
+  coord.x -= redCircle.x;
+  coord.y += redCircle.y;
   float scale = 100.0;
   float b = 0.0;
   if(sin(coord.y * scale) > -0.95){
-    b = 1.0;
+    b += 0.5;
+  }
+  if(sin(coord.x * scale) > -0.95){
+    b += 0.5;
   }
   gl_FragColor = vec4(b,b,b,1.0);
 }
