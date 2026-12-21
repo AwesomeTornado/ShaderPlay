@@ -4,7 +4,8 @@ let texcoordShader;
 $(".draggable").draggable();
 
 let redCircle = document.getElementById("redCircle");
-let redCircle = document.getElementById("greenCircle");
+let greenCircle = document.getElementById("greenCircle");
+let center = document.getElementById("center");
 
 async function setup() {
     // load the shader
@@ -19,9 +20,14 @@ async function draw() {
     shader(texcoordShader);
 
     texcoordShader.setUniform('resolution', [width, height]);
-    let red_x = parseFloat(redCircle.style.left);
-    let red_y = parseFloat(redCircle.style.top);
+    let red_x = parseFloat(redCircle.style.left) + 10;
+    let red_y = parseFloat(redCircle.style.top) + 10;
     texcoordShader.setUniform('redCircle', [red_x, red_y]);
+    let green_x = parseFloat(greenCircle.style.left) + 10;
+    let green_y = parseFloat(greenCircle.style.top) + 10;
+    texcoordShader.setUniform('greenCircle', [green_x, green_y]);
+    center.style.left = (width - 20)/ 2 + 'px';
+    center.style.top = (height - 20) / 2 + 'px';
     // rect gives us some geometry on the screen
     rect(0,0,width, height);
 }
