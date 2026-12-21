@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="35b1d09e-b3d0-4f72-96c9-f67f215d0a43" name="Changes" comment="Fix physics">
+    <list default="true" id="35b1d09e-b3d0-4f72-96c9-f67f215d0a43" name="Changes" comment="Fix root coloring H frequency">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cubic_roots/texcoord.frag" beforeDir="false" afterPath="$PROJECT_DIR$/cubic_roots/texcoord.frag" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/quadratic_roots/texcoord.frag" beforeDir="false" afterPath="$PROJECT_DIR$/quadratic_roots/texcoord.frag" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2_planets/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/2_planets/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cubic_roots/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/cubic_roots/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/quadratic_roots/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/quadratic_roots/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -85,7 +86,7 @@
       <updated>1797798151006</updated>
       <workItem from="1797798152014" duration="391000" />
       <workItem from="1797798548870" duration="35361000" />
-      <workItem from="1797874035585" duration="819000" />
+      <workItem from="1797874035585" duration="1664000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -199,7 +200,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797833481868</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="Fix root coloring H frequency">
+      <option name="closed" value="true" />
+      <created>1797874877479</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1797874877480</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -220,6 +229,7 @@
     <MESSAGE value="Implemented gravity simulation" />
     <MESSAGE value="styling" />
     <MESSAGE value="Fix physics" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fix physics" />
+    <MESSAGE value="Fix root coloring H frequency" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fix root coloring H frequency" />
   </component>
 </project>
