@@ -4,8 +4,9 @@ let texcoordShader;
 $(".draggable").draggable({
     containment: "body"
 });
-
+let screenDirty = 0;
 let redCircle = document.getElementById("redCircle");
+redCircle.addEventListener("mousemove", invalidateShader);
 let left_planet = document.getElementById("left_planet");
 let right_planet = document.getElementById("right_planet");
 
@@ -17,7 +18,12 @@ async function setup() {
     noStroke();
 }
 
+
+
 async function draw() {
+    if(screenDirty > 120)
+        return;
+    screenDirty += 1;
     // shader() sets the active shader with our shader
     shader(texcoordShader);
 
@@ -35,4 +41,8 @@ async function draw() {
 
 function windowResized(){
     resizeCanvas(windowWidth, windowHeight);
+}
+
+function invalidateShader(e){
+    screenDirty = 0;
 }

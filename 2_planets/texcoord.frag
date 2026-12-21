@@ -1,5 +1,5 @@
 #version 300 es
-precision mediump float;
+precision lowp float;
 
 // this is the same variable we declared in the vertex shader
 // we need to declare it here too!
@@ -48,7 +48,7 @@ void main() {
   vec2 right_planet = resolution * 2.0/3.0;
   right_planet.y = resolution.y * 1.0/3.0 + 5.0;
   float planet_mass = crazyness * 10.0;
-  float planet_size = 1.0;
+  float planet_size = 6.0;
   int iterations = 1000;
 
 
@@ -97,6 +97,9 @@ void main() {
   float r = mag(position - left_planet) / mag(resolution);
   float g = mag(position - right_planet) / mag(resolution);
   float b = mag(left_planet - right_planet) / mag(resolution);
+  r *= 1.2;
+  g *= 1.2;
+  b *= 1.2;
 
   fragColor = vec4(r,g,b,1.0);
 
