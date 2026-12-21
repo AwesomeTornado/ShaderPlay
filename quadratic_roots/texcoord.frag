@@ -65,7 +65,7 @@ void main() {
   vec2 r = mult_i(x_sq, a) + mult_i(x, b) + c;
   vec2 m_r = mult_i(m_sq, a) + mult_i(m, b) + c;
 
-  float ang = atan(r.y/r.x);
+  float ang = atan(r.y/r.x) / 3.141592;
   float mag = mag(r) / mag(m_r);
 
   vec3 hsvColor = vec3(ang, 0.8, (1.0/mag));

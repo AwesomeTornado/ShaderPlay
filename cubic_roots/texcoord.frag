@@ -77,7 +77,7 @@ void main() {
   vec2 r = cubic(a,b,c,d,coord);
   vec2 m_r = cubic(a,b,c,d,middle);
 
-  float ang = atan(r.y/r.x);
+  float ang = atan(r.y/r.x) / 3.141592;
   float mag = mag(r) / mag(m_r);
 
   vec3 hsvColor = vec3(ang, 0.8, (1.0/mag));
