@@ -30,8 +30,6 @@ async function draw() {
     let blue_x = parseFloat(blueCircle.style.left) + 10;
     let blue_y = parseFloat(blueCircle.style.top) + 10;
     texcoordShader.setUniform('blueCircle', [blue_x, blue_y]);
-    center.style.left = (width - 20)/ 2 + 'px';
-    center.style.top = (height - 20) / 2 + 'px';
     // rect gives us some geometry on the screen
     rect(0,0,width, height);
 }

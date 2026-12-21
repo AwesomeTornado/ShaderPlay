@@ -67,9 +67,8 @@ void main() {
 
   float ang = atan(r.y/r.x);
   float mag = mag(r) / mag(m_r);
-  mag /= scale;
 
-  vec3 hsvColor = vec3(ang, 0.8, 1.0-mag);
+  vec3 hsvColor = vec3(ang, 0.8, (1.0/mag));
 
   vec3 rgbColor = hsv2rgb(hsvColor);
 
