@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="35b1d09e-b3d0-4f72-96c9-f67f215d0a43" name="Changes" comment="Draggable grid!">
+    <list default="true" id="35b1d09e-b3d0-4f72-96c9-f67f215d0a43" name="Changes" comment="Correct transforms">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/script.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/texcoord.frag" beforeDir="false" afterPath="$PROJECT_DIR$/texcoord.frag" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/texcoord.vert" beforeDir="false" afterPath="$PROJECT_DIR$/texcoord.vert" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,7 +67,7 @@
       <option name="presentableId" value="Default" />
       <updated>1797798151006</updated>
       <workItem from="1797798152014" duration="391000" />
-      <workItem from="1797798548870" duration="14152000" />
+      <workItem from="1797798548870" duration="14582000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -96,7 +93,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797804663920</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Correct transforms">
+      <option name="closed" value="true" />
+      <created>1797812790152</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797812790152</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -106,6 +111,7 @@
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Added lines" />
     <MESSAGE value="Draggable grid!" />
-    <option name="LAST_COMMIT_MESSAGE" value="Draggable grid!" />
+    <MESSAGE value="Correct transforms" />
+    <option name="LAST_COMMIT_MESSAGE" value="Correct transforms" />
   </component>
 </project>

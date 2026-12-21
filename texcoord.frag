@@ -30,16 +30,21 @@ void main() {
   mat2 transform = mat2(-1.0 * x_vec.x,-1.0 * y_vec.x,x_vec.y,y_vec.y);
   //transform *= 0.005;
   mat2 inv_transform = inverse(transform);
-
   coord *= inv_transform;
   float scale = 1.0;
   float b = 1.0;
   if(mod(coord.x * scale, 2.0) < 1.0){
-    b -= 0.25;
+    b -= 0.5;
   }
   if(mod(coord.y * scale, 2.0) < 1.0){
-    b -= 0.25;
+    b -= 0.5;
+  }
+  fragColor = vec4(0.1,0.1,0.1,1.0);
+  if(b == 0.5){
+    fragColor = vec4(0.5,0.15,0.15,1.0);
+  }
+  if(b == 0.0){
+    fragColor = vec4(0.15,0.15,0.5,1.0);
   }
 
-  fragColor = vec4(b,b,b,1.0);
 }
