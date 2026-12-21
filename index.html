@@ -3,39 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <title>ShaderToys</title>
-    <h1>Hello!</h1>
-    <h5>Check out some of the shaders I've played around with.</h5>
-    <p>The dots in the top left corner represent configurable parameters to functions.
-    As you drag them around, your computer runs a shader to visualize the entire solution space at once.
-    </p>
-    <ul>
-        <li>
-            <a href="./2d_rotate_shear/">Transformation Matrices</a>
-            <p>Dots represent vector in a transformation matrix.</p>
-        </li>
-        <li>
-            <a href="./quadratic_roots/">Complex Quadratic Roots</a>
-            <p>Dots represent complex coefficients of a quadratic equation.
-            Shader visualizes every possible output, hue is rotation and lightness is magnitude.</p>
-            <p>You will notice bright white regions, these are the roots.</p>
-        </li>
-        <li>
-            <a href="./cubic_roots/">Complex Cubic Roots</a>
-            <p>Dots represent complex coefficients of a cubic equation.
-                Shader visualizes every possible output, hue is rotation and lightness is magnitude.</p>
-            <p>Notice that there are 3 roots instead of two.</p>
-        </li>
-        <li>
-            <a href="./2_planets/">Two Planets</a>
-            <p>Dot represents</p>
-            <p>Notice that there are 3 roots instead of two.</p>
-        </li>
-        <li>
-            <a href="example.com">example html list element</a>
-        </li>
-    </ul>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+<div class="skinnyText">
+<h1>Hello!</h1>
+<h5>Check out some of the shaders I've played around with.</h5>
+<p>The dots in the top left corner represent configurable parameters to functions.
+    As you drag them around, your computer runs a shader to visualize the entire solution space at once.
+</p>
+<ul>
+    <li>
+        <a href="./2d_rotate_shear/">Transformation Matrices</a>
+        <p>Dots represent vector in a transformation matrix.</p>
+    </li>
+    <li>
+        <a href="./quadratic_roots/">Complex Quadratic Roots</a>
+        <p>Dots represent complex coefficients of a quadratic equation.
+            Shader visualizes every possible output, hue is rotation and lightness is magnitude.</p>
+        <p>You will notice bright white regions, these are the roots.</p>
+    </li>
+    <li>
+        <a href="./cubic_roots/">Complex Cubic Roots</a>
+        <p>Dots represent complex coefficients of a cubic equation.
+            Shader visualizes every possible output, hue is rotation and lightness is magnitude.</p>
+        <p>Notice that there are 3 roots instead of two.</p>
+    </li>
+    <li>
+        <a href="./2_planets/">Two Planets</a>
+        <p>Dot represents starting velocity of a third planet, every pixel is a starting location. R, G, and B represent how far apart the planets are on simulation end.</p>
+        <p>Smooth continuous regions of color will generally behave as expected. Chaotic regions are simulations where small input changes can cause unpredictable results. Lighter regions represent stable systems, while dark regions are simulations that collapse.</p>
+    </li>
+    <li>
+        <a href="example.com">example html list element</a>
+    </li>
+</ul>
+</div>
 </body>
 </html>

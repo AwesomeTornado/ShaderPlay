@@ -1,7 +1,9 @@
 // a shader variable
 let texcoordShader;
 
-$(".draggable").draggable();
+$(".draggable").draggable({
+    containment: "body"
+});
 
 let redCircle = document.getElementById("redCircle");
 let greenCircle = document.getElementById("greenCircle");
