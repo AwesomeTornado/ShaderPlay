@@ -6,7 +6,6 @@ $(".draggable").draggable();
 let redCircle = document.getElementById("redCircle");
 let greenCircle = document.getElementById("greenCircle");
 let blueCircle = document.getElementById("blueCircle");
-let center = document.getElementById("center");
 
 async function setup() {
     // load the shader
