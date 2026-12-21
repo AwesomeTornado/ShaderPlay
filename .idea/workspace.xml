@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="35b1d09e-b3d0-4f72-96c9-f67f215d0a43" name="Changes" comment="Update readme">
-      <change afterPath="$PROJECT_DIR$/cubic_roots/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cubic_roots/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cubic_roots/texcoord.frag" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cubic_roots/texcoord.vert" afterDir="false" />
+    <list default="true" id="35b1d09e-b3d0-4f72-96c9-f67f215d0a43" name="Changes" comment="Add cubics">
+      <change afterPath="$PROJECT_DIR$/2_planets/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_planets/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_planets/texcoord.frag" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_planets/texcoord.vert" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/quadratic_roots/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/quadratic_roots/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -88,7 +87,7 @@
       <option name="presentableId" value="Default" />
       <updated>1797798151006</updated>
       <workItem from="1797798152014" duration="391000" />
-      <workItem from="1797798548870" duration="19921000" />
+      <workItem from="1797798548870" duration="21377000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -162,7 +161,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797816910043</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Add cubics">
+      <option name="closed" value="true" />
+      <created>1797818554915</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1797818554915</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -178,6 +185,7 @@
     <MESSAGE value="Pretty colors" />
     <MESSAGE value="Better value rolloff" />
     <MESSAGE value="Update readme" />
-    <option name="LAST_COMMIT_MESSAGE" value="Update readme" />
+    <MESSAGE value="Add cubics" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add cubics" />
   </component>
 </project>
